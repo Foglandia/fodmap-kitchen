@@ -1,0 +1,109 @@
+[
+  {
+    "id": 1,
+    "name": "Lemon herb roast chicken",
+    "category": "Dinner",
+    "time": "1 hr 15 min",
+    "servings": 4,
+    "madeHistory": [],
+    "notes": "",
+    "caution": "Check that your stock is onion and garlic free. Use garlic-infused oil for flavour.",
+    "ingredients": [
+      "1 whole chicken (~1.5kg)",
+      "2 tbsp garlic-infused olive oil",
+      "1 lemon, zested and halved",
+      "1 tsp dried thyme",
+      "1 tsp dried rosemary",
+      "Salt and pepper",
+      "500ml low-FODMAP chicken stock",
+      "4 medium carrots, halved",
+      "4 medium potatoes, quartered"
+    ],
+    "steps": [
+      "Preheat oven to 200°C (180°C fan).",
+      "Pat chicken dry. Rub all over with garlic oil, lemon zest, thyme, rosemary, salt and pepper.",
+      "Place lemon halves inside the cavity.",
+      "Arrange carrots and potatoes in a roasting tin. Place chicken on top.",
+      "Pour stock around the vegetables.",
+      "Roast for 75 minutes until juices run clear. Rest 10 minutes before carving."
+    ],
+    "source": ""
+  },
+  {
+    "id": 2,
+    "name": "Blueberry oat breakfast bowl",
+    "category": "Breakfast",
+    "time": "10 min",
+    "servings": 2,
+    "madeHistory": [],
+    "notes": "",
+    "caution": "Use certified gluten-free oats if you have coeliac disease. Limit blueberries to 1/4 cup per serving.",
+    "ingredients": [
+      "1 cup gluten-free rolled oats",
+      "2 cups lactose-free milk",
+      "1/2 cup fresh blueberries",
+      "2 tbsp maple syrup",
+      "1/4 tsp cinnamon",
+      "2 tbsp crushed walnuts"
+    ],
+    "steps": [
+      "Combine oats and milk in a saucepan over medium heat.",
+      "Cook stirring for 5 minutes until thickened to your liking.",
+      "Divide into bowls. Top with blueberries, walnuts, cinnamon and maple syrup."
+    ],
+    "source": ""
+  },
+  {
+    "id": 3,
+    "name": "Zucchini and feta frittata",
+    "category": "Lunch",
+    "time": "25 min",
+    "servings": 4,
+    "madeHistory": [],
+    "notes": "",
+    "caution": "Feta is low FODMAP in 1/4 cup servings. Avoid adding onion — use the green tops of spring onions instead.",
+    "ingredients": [
+      "6 large eggs",
+      "2 medium zucchini, grated",
+      "80g feta cheese, crumbled",
+      "Green tops of 2 spring onions, sliced",
+      "2 tbsp garlic-infused oil",
+      "Salt and pepper",
+      "1/4 cup lactose-free milk"
+    ],
+    "steps": [
+      "Preheat grill/broiler to high.",
+      "Squeeze excess moisture from grated zucchini using a clean cloth.",
+      "Whisk eggs with milk, salt and pepper.",
+      "Heat oil in an ovenproof frying pan. Sauté spring onion tops 1 min.",
+      "Add zucchini and cook 3 minutes.",
+      "Pour egg mixture over. Scatter feta. Cook on hob 3-4 min until edges set.",
+      "Transfer to grill for 3-4 minutes until golden and set through."
+    ],
+    "source": ""
+  },
+  {
+    "id": 4,
+    "name": "Strawberry chia pudding",
+    "category": "Snack",
+    "time": "5 min + 4 hrs",
+    "servings": 2,
+    "madeHistory": [],
+    "notes": "",
+    "caution": "Limit to 10 medium strawberries per serving. Use lactose-free or coconut milk.",
+    "ingredients": [
+      "4 tbsp chia seeds",
+      "400ml lactose-free milk or coconut milk",
+      "2 tbsp maple syrup",
+      "1/2 tsp vanilla extract",
+      "10 strawberries, sliced",
+      "1 tbsp desiccated coconut"
+    ],
+    "steps": [
+      "Combine chia seeds, milk, maple syrup and vanilla. Stir well.",
+      "Refrigerate at least 4 hours or overnight.",
+      "Serve topped with strawberries and coconut."
+    ],
+    "source": ""
+  }
+]
